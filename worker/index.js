@@ -179,10 +179,10 @@ export class Room {
     if (!room || room.status !== "playing" || !room.current) return;
     if (room.current.phase === "memorize") {
       room.current.phase = "playing";
-      room.current.deadline = Date.now() + 48000;
+      room.current.deadline = room.current.colorSeconds > 0 ? Date.now() + room.current.colorSeconds * 1000 + 3000 : null;
       await this.save(room);
       if (room.current.deadline) await this.state.storage.setAlarm(room.current.deadline); else await this.state.storage.deleteAlarm();
-      this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
+      this.broadcast({ type: "round-start", round: room.round, colorSeconds: room.current.colorSeconds, flag: room.current.public, players: this.publicRoom(room).players });
       return;
     }
     await this.finish(room, true);
