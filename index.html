@@ -97,11 +97,27 @@ body{background:radial-gradient(ellipse at 50% -28%,#243b58 0,#101e31 42%,#070f1
 #modeSelection .back-choice{margin-top:12px}
 @media(max-width:600px){.landing-screen{padding:12px}.landing-dialog{min-height:calc(100vh - 24px);padding:30px 18px;border-radius:24px}.landing-intro .start-title{font-size:56px!important;letter-spacing:4px!important}.landing-art{gap:9px;margin:12px 0 24px}.landing-art span{font-size:34px}#modeSelection .mode-choices{grid-template-columns:1fr}#modeSelection .mode-choice{min-height:98px;padding:15px}.landing-features span{padding:8px 12px}}
 
+
+/* Restore the vivid multicolour FLAGTONE identity */
+.brand h1{display:flex;gap:1px;letter-spacing:1px;text-shadow:0 5px 18px #0005}
+.brand h1 span:nth-child(1),.flagtone-wordmark span:nth-child(1){color:#ff5268}
+.brand h1 span:nth-child(2),.flagtone-wordmark span:nth-child(2){color:#ff9b45}
+.brand h1 span:nth-child(3),.flagtone-wordmark span:nth-child(3){color:#ffd447}
+.brand h1 span:nth-child(4),.flagtone-wordmark span:nth-child(4){color:#77d66b}
+.brand h1 span:nth-child(5),.flagtone-wordmark span:nth-child(5){color:#35c5d9}
+.brand h1 span:nth-child(6),.flagtone-wordmark span:nth-child(6){color:#4b9eff}
+.brand h1 span:nth-child(7),.flagtone-wordmark span:nth-child(7){color:#9b79ff}
+.brand h1 span:nth-child(8),.flagtone-wordmark span:nth-child(8){color:#ed76c7}
+.landing-intro .flagtone-wordmark{display:flex;justify-content:center;gap:clamp(1px,.6vw,7px);font-size:clamp(54px,10vw,100px)!important;letter-spacing:0!important;line-height:1.08;text-shadow:0 12px 35px #0008;margin:10px 0 14px!important}
+.landing-intro .flagtone-wordmark span{display:inline-block}
+.landing-intro .flagtone-wordmark span:nth-child(1){filter:drop-shadow(0 0 16px #ff526833)}
+.landing-intro .flagtone-wordmark span:nth-child(8){filter:drop-shadow(0 0 16px #ed76c733)}
+
 </style>
 </head>
 <body>
 <div class="app">
-<header><div class="brand"><div class="mark">🏳️</div><div><h1><span>FLAG</span><span>T</span><span>O</span><span>N</span><span>E</span></h1><div class="tagline">تحدّى ذاكرتك… واضبط ألوان العالم</div></div></div><div class="round-pill hidden" id="modeLabel">وضع فردي · جولة تدريبية</div></header>
+<header><div class="brand"><div class="mark">🏳️</div><div><h1 aria-label="FLAGTONE"><span>F</span><span>L</span><span>A</span><span>G</span><span>T</span><span>O</span><span>N</span><span>E</span></h1><div class="tagline">تحدّى ذاكرتك… واضبط ألوان العالم</div></div></div><div class="round-pill hidden" id="modeLabel">وضع فردي · جولة تدريبية</div></header>
 <div class="layout">
 <section class="main-panel">
 <div class="prompt"><h2>أعد بناء العلم من ذاكرتك</h2><p>اضبط درجات الألوان بدقة، ونافس على أعلى نتيجة</p></div>
@@ -126,7 +142,7 @@ body{background:radial-gradient(ellipse at 50% -28%,#243b58 0,#101e31 42%,#070f1
 <div class="dialog start-dialog landing-dialog">
 <div id="landingIntro" class="landing-intro">
 <div class="start-emblem">🏳️</div><div class="start-kicker">تحدّي ألوان الأعلام</div>
-<h2 class="start-title">FLAGTONE</h2>
+<h2 class="start-title flagtone-wordmark" aria-label="FLAGTONE"><span>F</span><span>L</span><span>A</span><span>G</span><span>T</span><span>O</span><span>N</span><span>E</span></h2>
 <p class="start-description">اختبر ذاكرتك، وأعد بناء ألوان أعلام العالم بدقة.</p>
 <div class="landing-art" aria-hidden="true"><span>🇸🇦</span><span>🇯🇵</span><span>🇧🇷</span><span>🇫🇷</span><span>🇿🇦</span></div>
 <div class="landing-features"><span>195 دولة</span><span>تحدّي ذاكرة</span><span>دقّة ألوان</span></div>
@@ -182,7 +198,8 @@ function beginColoring(){phase='playing';playing=true;$('onlineStartBtn')?.class
 function startRound(){if(!records.length)return;if(round>=10){round=0;score=0;$('totalScore').textContent='0 ★'}clearInterval(tick);current=pickCountry();round++;$('roundNo').textContent=round+' / 10';memorizeSeconds=Number($('memorizeDuration')?.value??120);colorSeconds=Number($('colorDuration')?.value??120);showMemorizeFlag()}
 async function finishRound(auto=false){if(!playing||phase!=='playing')return;phase='results';playing=false;clearInterval(tick);$('submitBtn').disabled=true;$('startBtn').classList.remove('hidden');$('startBtn').textContent=round>=10?'ابدأ من جديد':'الجولة التالية';$('resultPanel').innerHTML='<div class="result-placeholder">نحسب دقة الألوان…</div>';const result=await weightedScore();score+=result.points;$('totalScore').textContent=score+' ★';const rows=current.flag.field_colors.map((f,i)=>{const guess=rgbHex(hsvRgb(guesses[i].h,guesses[i].s,guesses[i].b));const [h,s,b]=rgbHsv(hexRgb(f.hex));const [gh,gs,gb]=[guesses[i].h,guesses[i].s,guesses[i].b];const de=deltaE00(hexToLab(f.hex),hexToLab(guess));return `<div class="compare-row"><div class="mini-swatch" style="background:${f.hex}"></div><div class="mini-swatch" style="background:${guess}"></div><span class="diff">ΔE00 <b>${de.toFixed(1)}</b></span><span class="diff">H ${h} / ${gh}</span></div>`}).join('');$('resultPanel').innerHTML=`<div class="result-content"><div><h3>RESULT</h3><div class="result-score">${result.points}/100</div><div style="color:var(--muted);font-size:12px">${auto?'انتهى الوقت':'تم التسليم'} · ${result.avg.toFixed(2)} ΔE00</div></div><div><h3>ORIGINAL / YOUR COLOR</h3><div class="result-detail">${rows}</div></div><div><h3>ROUND SUMMARY</h3><div style="font-size:13px;color:var(--muted);line-height:1.9">كلما قلّ فرق اللون ارتفعت نتيجتك.<br>النقاط المضافة: <b style="color:var(--gold)">+${result.points}</b></div></div></div>`;$('countryHint').textContent='انتهت الجولة · '+current.name_ar}
 
-const ROOM_API_URL='https://flagtone-rooms.yafnan.workers.dev';\nfunction apiBase(){return ROOM_API_URL}
+const ROOM_API_URL='https://flagtone-rooms.yafnan.workers.dev';
+function apiBase(){return ROOM_API_URL}
 function showOnlineError(message){$('onlineError').textContent=message||''}
 function openOnlineSetup(){if(onlineState){$('onlineLobby').classList.remove('hidden');renderOnlineLobby();return}$('onlineSetup').classList.remove('hidden');showOnlineError('')}
 function connectRoom(data,code){onlineState={code,playerId:data.playerId,host:!!data.room?.players?.find(p=>p.id===data.playerId)?.host,api:apiBase()};onlineRoom=data.room;$('onlineSetup').classList.add('hidden');$('onlineLobby').classList.remove('hidden');$('modeLabel').textContent='وضع أونلاين · '+code;$('lobbyCode').textContent=code;renderOnlineLobby();const wsBase=onlineState.api.replace(/^https:/,'wss:').replace(/^http:/,'ws:');onlineSocket=new WebSocket(wsBase+'/api/rooms/'+code+'/ws?playerId='+encodeURIComponent(data.playerId));onlineSocket.onmessage=async event=>{const msg=JSON.parse(event.data);if(msg.type==='room'){onlineRoom=msg.room;renderOnlineLobby()}else if(msg.type==='round-memorize'){startOnlineMemorize(msg)}else if(msg.type==='round-start'){startOnlineRound(msg)}else if(msg.type==='round-result'){await showOnlineResult(msg)}else if(msg.type==='error'){showOnlineError(msg.message)}};onlineSocket.onclose=()=>{if(onlineState)$('lobbyStatus').textContent='انقطع الاتصال بالغرفة'};onlineSocket.onerror=()=>showOnlineError('تعذر الاتصال بسيرفر الغرف')}
@@ -198,7 +215,9 @@ async function showOnlineResult(msg){if(!current||!playing)return;current.flag.f
 function leaveOnlineRoom(){clearInterval(tick);playing=false;$('submitBtn').disabled=true;if(onlineSocket){onlineSocket.close();onlineSocket=null}onlineState=null;onlineRoom=null;$('onlineLobby').classList.add('hidden');$('modeLabel').textContent='وضع فردي · جولة تدريبية';$('startBtn').textContent='ابدأ الجولة التالية';$('startBtn').classList.remove('hidden')}
 
 async function init(){try{const r=await fetch(DATA_URL);if(!r.ok)throw new Error('تعذر تحميل قاعدة الأعلام');const d=await r.json();records=d.records||[];$('welcome').classList.remove('hidden')}catch(e){$('flagFrame').innerHTML='<div class="flag-fallback">ما قدرنا نحمل قاعدة الأعلام. حدّث الصفحة وحاول مرة ثانية.</div>';console.error(e)}}
-$('submitBtn').addEventListener('click',()=>onlineState?submitOnlineGuess():finishRound(false));$('startBtn').addEventListener('click',()=>onlineState?startOnlineRoundHost():startRound());$('closeOnlineBtn').addEventListener('click',()=>$('onlineSetup').classList.add('hidden'));$('createRoomBtn').addEventListener('click',createOnlineRoom);$('joinRoomBtn').addEventListener('click',joinOnlineRoom);$('onlineStartBtn').addEventListener('click',startOnlineRoundHost);$('leaveRoomBtn').addEventListener('click',leaveOnlineRoom);$('landingContinue').addEventListener('click',()=>{$('landingIntro').classList.add('hidden');$('modeSelection').classList.remove('hidden')});\n$('backToIntro').addEventListener('click',()=>{$('modeSelection').classList.add('hidden');$('landingIntro').classList.remove('hidden')});\n$('chooseSolo').addEventListener('click',()=>{$('modeChoices').classList.add('hidden');$('backToIntro').classList.add('hidden');$('soloSettings').classList.remove('hidden')});
+$('submitBtn').addEventListener('click',()=>onlineState?submitOnlineGuess():finishRound(false));$('startBtn').addEventListener('click',()=>onlineState?startOnlineRoundHost():startRound());$('closeOnlineBtn').addEventListener('click',()=>$('onlineSetup').classList.add('hidden'));$('createRoomBtn').addEventListener('click',createOnlineRoom);$('joinRoomBtn').addEventListener('click',joinOnlineRoom);$('onlineStartBtn').addEventListener('click',startOnlineRoundHost);$('leaveRoomBtn').addEventListener('click',leaveOnlineRoom);$('landingContinue').addEventListener('click',()=>{$('landingIntro').classList.add('hidden');$('modeSelection').classList.remove('hidden')});
+$('backToIntro').addEventListener('click',()=>{$('modeSelection').classList.add('hidden');$('landingIntro').classList.remove('hidden')});
+$('chooseSolo').addEventListener('click',()=>{$('modeChoices').classList.add('hidden');$('backToIntro').classList.add('hidden');$('soloSettings').classList.remove('hidden')});
 $('chooseOnline').addEventListener('click',()=>{$('welcome').classList.add('hidden');openOnlineSetup()});
 $('backToModes').addEventListener('click',()=>{$('soloSettings').classList.add('hidden');$('modeChoices').classList.remove('hidden');$('backToIntro').classList.remove('hidden')});
 $('welcomeStart').addEventListener('click',()=>{$('welcome').classList.add('hidden');$('modeLabel').textContent='وضع فردي · جولة تدريبية';memorizeSeconds=Number($('memorizeDuration').value);startRound()});init();
