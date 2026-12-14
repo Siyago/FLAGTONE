@@ -16,7 +16,9 @@
     "iso3166_3_colors": 172,
     "lab": "CIELAB D65",
     "origin": "upstream dominant_colours metadata",
-    "all_values_are_artwork_references": true
+    "all_values_are_artwork_references": true,
+    "extraction_method": "upstream dominant_colours metadata; documented as unique SVG fill attribute values",
+    "not_area_weighted": true
   },
   "source": {
     "name": "amckenna41/iso3166-flags",
@@ -57,6 +59,7 @@
     "Includes every ISO 3166-1, ISO 3166-2 and ISO 3166-3 flag asset represented in the source metadata catalog at import time.",
     "This does not claim coverage of every non-ISO flag worldwide, such as all organizations, movements, cities, or historical subnational flags.",
     "Entity names and political-status labels are not supplied in this palette import; join them from an authoritative naming/status source before displaying end-user labels.",
-    "Palette values come from the source artwork metadata and are not official government colour specifications. The source quality field is preserved but is not interpreted as pixel-area coverage."
+    "Palette values come from the source artwork metadata and are not official government colour specifications. The source quality field is preserved but is not interpreted as pixel-area coverage.",
+    "Upstream metadata documentation defines dominant_colours as unique fill values extracted from SVG fill attributes; values are not weighted by painted area."
   ]
 }
