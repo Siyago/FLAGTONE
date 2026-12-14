@@ -13,7 +13,7 @@ The current database contains **3,130 flag assets** from the ISO 3166-1/2/3 cata
 | ISO 3166-3 formerly used country flags | 24 |
 | **Total** | **3,130** |
 
-The source metadata contains **19,782 colour values** across these records. CIELAB D65 values are precomputed for the imported HEX values.
+The source metadata contains **19,782 colour values** across these records. CIELAB D65 values are precomputed for the imported HEX values. The upstream metadata documentation defines `dominant_colours` as unique HEX/RGB fill values extracted from SVG `fill` attributes; these are not pixel-area measurements.
 
 This is a broad ISO flag catalogue, not literally every flag in existence. Non-ISO organizations, cities, movements, historical subnational entities and other vexillological categories still need separate sourced collections.
 
@@ -42,7 +42,7 @@ Each palette entry retains HEX, RGB, Lab, origin, confidence, and an explicit `o
 - SVG/raster palette colours describe the artwork file, not necessarily a legally specified national colour.
 - A colour is marked official only after checking a primary government or regulatory source.
 - Do not invent missing HEX, Pantone, or official specifications.
-- The ISO catalogue's `quality` metric is preserved as supplied; it is not interpreted as colour area coverage.
+- The ISO catalogue's `quality` metric is preserved as supplied; it is a quality proxy (vector-element count for SVGs or Laplacian variance for raster files), not colour area coverage.
 - The imported records currently use ISO codes as stable IDs. Human-readable names and political-status labels need an authoritative metadata join before being shown to players.
 - SVG palettes may contain emblem details, anti-aliasing or decorative colours. A future refinement should classify field colours versus emblem/details and retain source evidence.
 
