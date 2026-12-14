@@ -1,0 +1,12 @@
+{
+  "name": "flagtone",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "import:flags": "node scripts/import-flagtone.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
