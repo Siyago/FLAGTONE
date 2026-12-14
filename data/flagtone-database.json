@@ -11,7 +11,9 @@
   },
   "palette": {
     "colors_total": 19782,
-    "records_without_palette": 959,
+    "iso3166_1_colors": 1317,
+    "iso3166_2_colors": 18293,
+    "iso3166_3_colors": 172,
     "lab": "CIELAB D65",
     "origin": "upstream dominant_colours metadata",
     "all_values_are_artwork_references": true
@@ -19,7 +21,8 @@
   "source": {
     "name": "amckenna41/iso3166-flags",
     "url": "https://github.com/amckenna41/iso3166-flags",
-    "license": "MIT for repository dataset/code; upstream artwork rights may vary"
+    "license": "MIT for repository dataset/code; upstream artwork rights may vary",
+    "attribution": "Copyright (c) 2021 AJ McKenna; MIT License. See THIRD_PARTY_NOTICES.md."
   },
   "files": [
     "data/iso3166-1.json",
@@ -50,5 +53,10 @@
     "artwork_palette_is_not_official_specification": true,
     "comparison": "CIEDE2000"
   },
-  "note": "Includes ISO 3166-1, ISO 3166-2 and ISO 3166-3 flag assets present in the source catalog. This does not claim coverage of every non-ISO flag worldwide. Entity names and political-status labels require a separate authoritative metadata join."
+  "notes": [
+    "Includes every ISO 3166-1, ISO 3166-2 and ISO 3166-3 flag asset represented in the source metadata catalog at import time.",
+    "This does not claim coverage of every non-ISO flag worldwide, such as all organizations, movements, cities, or historical subnational flags.",
+    "Entity names and political-status labels are not supplied in this palette import; join them from an authoritative naming/status source before displaying end-user labels.",
+    "Palette values come from the source artwork metadata and are not official government colour specifications. The source quality field is preserved but is not interpreted as pixel-area coverage."
+  ]
 }
