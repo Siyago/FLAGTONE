@@ -60,6 +60,15 @@
     "This does not claim coverage of every non-ISO flag worldwide, such as all organizations, movements, cities, or historical subnational flags.",
     "Entity names and political-status labels are not supplied in this palette import; join them from an authoritative naming/status source before displaying end-user labels.",
     "Palette values come from the source artwork metadata and are not official government colour specifications. The source quality field is preserved but is not interpreted as pixel-area coverage.",
-    "Upstream metadata documentation defines dominant_colours as unique fill values extracted from SVG fill attributes; values are not weighted by painted area."
-  ]
+    "Upstream metadata documentation defines dominant_colours as unique fill values extracted from SVG fill attributes; values are not weighted by painted area.",
+    "The playable country list is data/countries-195.json and contains 195 current-country entries; the broader 3,130-record archive is not the game list."
+  ],
+  "playable_dataset": {
+    "path": "data/countries-195.json",
+    "count": 195,
+    "scope": "193 UN member states plus Palestine and the Holy See",
+    "status": "created_country_only_dataset",
+    "naming_source": "mledoze/countries",
+    "note": "Use this file as the game country list. The wider ISO asset archive remains for research only."
+  }
 }
