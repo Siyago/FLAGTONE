@@ -19,9 +19,10 @@ export default {
       const code = roomCode();
       const stub = env.ROOMS.get(env.ROOMS.idFromName(code));
       const result = await stub.fetch("https://room.internal/create", {
-        method: "POST", body: JSON.stringify({ name: body.name || "لاعب 1" })
+        method: "POST", body: JSON.stringify({ name: body.name || "لاعب 1", code })
       });
-      return new Response(await result.text(), { status: result.status, headers: cors });
+      const payload = await result.json();
+      return json({ ...payload, code }, result.status);
     }
 
     const code = match[1];
@@ -55,9 +56,9 @@ export class Room {
       if (existing) return json({ error: "Room already exists" }, 409);
       const body = await request.json();
       const player = { id: crypto.randomUUID(), name: cleanName(body.name), host: true, connected: false, ready: false, submitted: false, guess: null, score: 0 };
-      const room = { code: "", status: "waiting", hostId: player.id, players: [player], round: 0, current: null };
+      const room = { code: body.code, status: "waiting", hostId: player.id, players: [player], round: 0, current: null };
       await this.state.storage.put("room", room);
-      return json({ code: roomCodeFromRequest(url), playerId: player.id, room: this.publicRoom(room) });
+      return json({ code: room.code, playerId: player.id, room: this.publicRoom(room) });
     }
 
     if (url.pathname === "/join" && request.method === "POST") {
@@ -90,7 +91,7 @@ export class Room {
     if (!player) return json({ error: "Unknown player" }, 403);
     const pair = new WebSocketPair();
     const client = pair[0], server = pair[1];
-    server.accept();
+    this.state.acceptWebSocket(server);
     server.serializeAttachment({ playerId });
     this.sockets.add(server);
     player.connected = true;
@@ -179,7 +180,7 @@ export class Room {
   }
   broadcast(data) {
     const payload = JSON.stringify(data);
-    for (const socket of this.sockets) {
+    for (const socket of this.state.getWebSockets()) {
       try { socket.send(payload); } catch { this.sockets.delete(socket); }
     }
   }
@@ -187,8 +188,4 @@ export class Room {
 
 function cleanName(value) {
   return String(value || "لاعب").trim().slice(0, 18) || "لاعب";
-}
-function roomCodeFromRequest() {
-  // The Worker route chooses the room ID; this response is patched with the route's code client-side.
-  return "";
 }
