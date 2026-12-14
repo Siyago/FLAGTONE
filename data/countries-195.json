@@ -15029,17 +15029,17 @@
               255,
               255
             ],
-            "role": "official_inscription_and_sword_white",
-            "origin": "Saudi Ministry of Culture flag usage guide 2023",
-            "confidence": "official_design_specification_display_white",
-            "official": true,
+            "role": "snow_white_display_approximation",
+            "origin": "Saudi Ministry of Culture 2023 guide names the shahada and sword color snow white; #FFFFFF is the screen representation",
+            "confidence": "official_named_color_display_approximation",
+            "official": false,
             "source_url": "https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf"
           }
         ],
         "color_audit": {
           "status": "official_primary_source_verified",
           "source_method": "Compared source SVG with Saudi Ministry of Culture 2023 flag usage guide",
-          "official_specification": "green RGB 0,84,48 / HEX #005430; devices white",
+          "official_specification": "green RGB 0,84,48 / HEX #005430; shahada and sword specified as snow white (no verified numeric white code in the cited table)",
           "discrepancy": "Upstream SVG field green #165D31 differs from the official digital guide value; use #005430 for FLAGTONE scoring.",
           "source_url": "https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf"
         }
