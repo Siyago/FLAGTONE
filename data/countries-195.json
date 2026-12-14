@@ -128,7 +128,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -197,7 +203,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -232,7 +244,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -403,7 +421,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -472,7 +496,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -575,7 +605,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -644,7 +680,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -747,7 +789,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -799,7 +847,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -851,7 +905,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -937,7 +997,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1006,7 +1072,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1075,7 +1147,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1144,7 +1222,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1213,7 +1297,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1265,7 +1355,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1334,7 +1430,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1386,7 +1488,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1472,7 +1580,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1541,7 +1655,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -1610,7 +1730,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -2002,7 +2128,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -2445,7 +2577,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -2582,7 +2720,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -2651,7 +2795,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -2737,7 +2887,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -2806,7 +2962,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -2875,7 +3037,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -2961,7 +3129,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3013,7 +3187,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3048,7 +3228,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3117,7 +3303,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3169,7 +3361,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -3238,7 +3436,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3307,7 +3511,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3376,7 +3586,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3428,7 +3644,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3497,7 +3719,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3600,7 +3828,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3686,7 +3920,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3755,7 +3995,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3824,7 +4070,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3893,7 +4145,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -3962,7 +4220,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -4014,7 +4278,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -4083,7 +4353,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -4288,7 +4564,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -4340,7 +4622,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -4562,7 +4850,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -4631,7 +4925,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -4955,7 +5255,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5041,7 +5347,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5127,7 +5439,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5366,7 +5684,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5435,7 +5759,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5521,7 +5851,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5573,7 +5909,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5761,7 +6103,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5830,7 +6178,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -5882,7 +6236,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -5951,7 +6311,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6020,7 +6386,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -6055,7 +6427,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6141,7 +6519,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6193,7 +6577,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6262,7 +6652,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6348,7 +6744,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6485,7 +6887,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6537,7 +6945,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6606,7 +7020,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6896,7 +7316,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -6999,7 +7425,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7051,7 +7483,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7137,7 +7575,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7308,7 +7752,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7377,7 +7827,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7429,7 +7885,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7515,7 +7977,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7584,7 +8052,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7687,7 +8161,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7773,7 +8253,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7842,7 +8328,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7894,7 +8386,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -7963,7 +8461,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8032,7 +8536,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8101,7 +8611,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8153,7 +8669,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -8205,7 +8727,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8291,7 +8819,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8326,7 +8860,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8395,7 +8935,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8498,7 +9044,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8601,7 +9153,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8687,7 +9245,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -8773,7 +9337,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8842,7 +9412,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8911,7 +9487,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -8980,7 +9562,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9066,7 +9654,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9152,7 +9746,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9238,7 +9838,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9341,7 +9947,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9410,7 +10022,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9479,7 +10097,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9548,7 +10172,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9600,7 +10230,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9635,7 +10271,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9687,7 +10329,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9892,7 +10540,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -9961,7 +10615,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -10030,7 +10690,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11068,7 +11734,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11137,7 +11809,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11189,7 +11867,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11241,7 +11925,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11293,7 +11983,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11379,7 +12075,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11516,7 +12218,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11585,7 +12293,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11671,7 +12385,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11740,7 +12460,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11826,7 +12552,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11912,7 +12644,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -11998,7 +12736,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12101,7 +12845,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12170,7 +12920,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12222,7 +12978,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12563,7 +13325,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12632,7 +13400,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12701,7 +13475,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12753,7 +13533,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12822,7 +13608,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -12925,7 +13717,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13011,7 +13809,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13063,7 +13867,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13149,7 +13959,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13201,7 +14017,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13287,7 +14109,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13339,7 +14167,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13408,7 +14242,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13460,7 +14300,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13546,7 +14392,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13649,7 +14501,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13752,7 +14610,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13821,7 +14685,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13873,7 +14743,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -13942,7 +14818,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14011,7 +14893,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14097,7 +14985,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14113,24 +15007,20 @@
         "source_file": "iso3166-1-flags/sa.svg",
         "image_url": "https://raw.githubusercontent.com/amckenna41/iso3166-flags/main/iso3166-1-flags/sa.svg",
         "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/sa.svg",
-        "palette_source": "iso3166-flags metadata dominant_colours; artwork values, not government specifications",
+        "palette_source": "Official digital color specification for green (RGB 0,84,48 / HEX #005430) and white devices per Saudi Ministry of Culture 2023 guide; replaces artwork-derived green #165D31 for game target.",
         "colors": [
           {
-            "hex": "#165D31",
+            "hex": "#005430",
             "rgb": [
-              22,
-              93,
-              49
+              0,
+              84,
+              48
             ],
-            "lab": [
-              34.4379,
-              -32.5999,
-              19.1777
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
+            "role": "official_field_green",
+            "origin": "Saudi Ministry of Culture flag usage guide 2023",
+            "confidence": "official_digital_specification",
+            "official": true,
+            "source_url": "https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf"
           },
           {
             "hex": "#FFFFFF",
@@ -14139,17 +15029,20 @@
               255,
               255
             ],
-            "lab": [
-              100,
-              0,
-              0
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
+            "role": "official_inscription_and_sword_white",
+            "origin": "Saudi Ministry of Culture flag usage guide 2023",
+            "confidence": "official_design_specification_display_white",
+            "official": true,
+            "source_url": "https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf"
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "official_primary_source_verified",
+          "source_method": "Compared source SVG with Saudi Ministry of Culture 2023 flag usage guide",
+          "official_specification": "green RGB 0,84,48 / HEX #005430; devices white",
+          "discrepancy": "Upstream SVG field green #165D31 differs from the official digital guide value; use #005430 for FLAGTONE scoring.",
+          "source_url": "https://cms.saudiflag.sa/uploads/Saudi_flag_ENGLISH_2023_617441c5ce.pdf"
+        }
       }
     },
     {
@@ -14218,7 +15111,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14287,7 +15186,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14339,7 +15244,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14425,7 +15336,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14494,7 +15411,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14665,7 +15588,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14887,7 +15816,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -14939,7 +15874,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15042,7 +15983,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15162,7 +16109,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15248,7 +16201,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15334,7 +16293,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15403,7 +16368,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15489,7 +16460,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15541,7 +16518,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15678,7 +16661,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15781,7 +16770,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15850,7 +16845,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -15919,7 +16920,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16005,7 +17012,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16074,7 +17087,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16160,7 +17179,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16263,7 +17288,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16349,7 +17380,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16401,7 +17438,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16470,7 +17513,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16522,7 +17571,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16574,7 +17629,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16677,7 +17738,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16763,7 +17830,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16900,7 +17973,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -16935,7 +18014,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17004,7 +18089,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17073,7 +18164,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -17159,7 +18256,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17262,7 +18365,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -17331,7 +18440,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17417,7 +18532,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17469,7 +18590,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17555,7 +18682,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17624,7 +18757,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17693,7 +18832,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -17813,7 +18958,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "svg_palette_cross_checked",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+        }
       }
     },
     {
@@ -17899,7 +19050,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     },
     {
@@ -18036,7 +19193,13 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "color_audit": {
+          "status": "pending",
+          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "official_specification": "not_verified",
+          "note": "Not yet individually checked against source SVG and primary national specification."
+        }
       }
     }
   ],
@@ -18044,5 +19207,24 @@
     "This is a playable country-only starter dataset, not a claim that every listed palette value is an official legally specified flag color.",
     "Palette values are inherited from upstream artwork metadata; they must be visually and source-verified before being used as authoritative target colors.",
     "The Holy See is the UN observer entity; the flag represents Vatican City / the Holy See convention used in country lists."
-  ]
+  ],
+  "color_audit_summary": {
+    "total_countries": 195,
+    "official_primary_source_verified": 1,
+    "svg_palette_cross_checked": 9,
+    "pending_individual_review": 185,
+    "policy": "Never label artwork-derived HEX/RGB values official. Use official national standards when available; otherwise retain artwork reference colors with explicit approximation status. Distinguish flag field colors from emblem/detail colors.",
+    "first_audit_batch": [
+      "SA",
+      "BR",
+      "VA",
+      "ZA",
+      "KR",
+      "US",
+      "FR",
+      "GB",
+      "JP",
+      "CN"
+    ]
+  }
 }
