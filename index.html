@@ -56,7 +56,7 @@ function hsvRgb(h,s,v){s/=100;v/=100;let c=v*s,x=c*(1-Math.abs((h/60)%2-1)),m=v-
 function rgbHsv([r,g,b]){r/=255;g/=255;b/=255;let max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min,h=0;if(d){if(max===r)h=60*(((g-b)/d)%6);else if(max===g)h=60*((b-r)/d+2);else h=60*((r-g)/d+4)}if(h<0)h+=360;return [Math.round(h),Math.round(max===0?0:d/max*100),Math.round(max*100)]}
 function randomInt(n){return Math.floor(Math.random()*n)}
 function randomGuess(){return {h:randomInt(360),s:randomInt(101),b:randomInt(101)}}
-function fmtTime(n){return '00:'+String(n).padStart(2,'0')}
+function fmtTime(n){return String(Math.floor(n/60)).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}
 function updateTimer(){ $('timer').textContent=fmtTime(seconds);$('timer').classList.toggle('warning',seconds<=10)}
 function makeRange(label,key,value,max,gradient){return `<div class="slider-block"><div class="slider-head"><span>${label}</span><output data-value="${key}">${value}</output></div><input aria-label="${label}" type="range" min="0" max="${max}" value="${value}" data-key="${key}" style="background:${gradient}"></div>`}
 function fieldCard(g,i){const hex=rgbHex(hsvRgb(g.h,g.s,g.b));return `<div class="field-card" data-index="${i}"><div class="field-top"><span>COLOR ${String(i+1).padStart(2,'0')}</span><span>HSB</span></div><div class="field-color" data-preview style="background:${hex}"></div><div class="sliders">${makeRange('HUE','h',g.h,359,'linear-gradient(90deg,#f00,#ff0,#0f0,#0ff,#00f,#f0f,#f00)')}${makeRange('SATURATION','s',g.s,100,'linear-gradient(90deg,#888,#246bd0)')}${makeRange('BRIGHTNESS','b',g.b,100,'linear-gradient(90deg,#000,#fff)')}</div></div>`}
