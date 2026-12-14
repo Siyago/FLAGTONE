@@ -130,14 +130,14 @@ export class Room {
       room.players.forEach(p => { p.guess = null; p.submitted = false; });
       await this.save(room);
       if (room.current.deadline) await this.state.storage.setAlarm(room.current.deadline);
-      this.broadcast({ type: "round-memorize", round: room.round, memorizeSeconds: room.current.memorizeSeconds, flag: room.current.public, players: this.publicRoom(room).players });
+      this.broadcast({ type: "round-memorize", round: room.round, memorizeSeconds: room.current.memorizeSeconds, colorSeconds: room.current.colorSeconds, flag: room.current.public, players: this.publicRoom(room).players });
       
     } else if (data.type === "memorize-end" && player.host && room.status === "playing" && room.current?.phase === "memorize") {
       room.current.phase = "playing";
       room.current.deadline = room.current.colorSeconds > 0 ? Date.now() + room.current.colorSeconds * 1000 + 3000 : null;
       await this.save(room);
       if (room.current.deadline) await this.state.storage.setAlarm(room.current.deadline); else await this.state.storage.deleteAlarm();
-      this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
+      this.broadcast({ type: "round-start", round: room.round, colorSeconds: room.current.colorSeconds, flag: room.current.public, players: this.publicRoom(room).players });
       return;
     } else if (data.type === "guess" && room.status === "playing" && !player.submitted) {
       player.guess = Array.isArray(data.colors) ? data.colors.slice(0, 12) : null;
