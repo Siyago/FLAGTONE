@@ -122,7 +122,7 @@ export class Room {
       room.current = {
         public: { countryId: data.flag?.id, imageUrl: data.flag?.image_url, fieldCount: data.flag?.field_colors?.length, duration: 45 },
         answer: data.flag?.field_colors || [],
-        deadline: Date.now() + 45000
+        deadline: Date.now() + 48000
       };
       room.players.forEach(p => { p.guess = null; p.submitted = false; });
       await this.save(room);
