@@ -56,3 +56,11 @@ npm run import:flags
 ```
 
 The flags.page importer writes `data/flagtone-database.json`; use it as a supplementary national-specification source rather than overwriting the ISO catalogue manifest.
+
+## Game implementation
+
+- `index.html` contains the responsive single-player game UI and the online room/lobby client.
+- `src/color-science.js` provides CIELAB D65 and CIEDE2000 scoring.
+- The browser estimates visible field-colour coverage by sampling the SVG artwork; if a complete reliable match cannot be extracted, it falls back to equal weights rather than inventing area values.
+- `worker/` contains the separate Cloudflare Durable Objects room service for 2–4 player rooms. Deploy it separately using [worker/README.md](worker/README.md), then enter its `workers.dev` URL in the game's online setup dialog.
+- GitHub Actions checks the colour-science tests and JavaScript syntax on pushes to `main`.
