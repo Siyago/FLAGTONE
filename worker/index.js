@@ -130,7 +130,14 @@ export class Room {
       await this.save(room);
       if (room.current.deadline) await this.state.storage.setAlarm(room.current.deadline);
       this.broadcast({ type: "round-memorize", round: room.round, memorizeSeconds: room.current.memorizeSeconds, flag: room.current.public, players: this.publicRoom(room).players });
-      if (room.current.memorizeSeconds === 0) this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
+      
+    } else if (data.type === "memorize-end" && player.host && room.status === "playing" && room.current?.phase === "memorize") {
+      room.current.phase = "playing";
+      room.current.deadline = Date.now() + 48000;
+      await this.save(room);
+      await this.state.storage.setAlarm(room.current.deadline);
+      this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
+      return;
     } else if (data.type === "guess" && room.status === "playing" && !player.submitted) {
       player.guess = Array.isArray(data.colors) ? data.colors.slice(0, 12) : null;
     } else if (data.type === "scores" && player.host && room.status === "results") {
