@@ -18832,16 +18832,16 @@
         "palette_source": "iso3166-flags metadata dominant_colours; artwork values, not government specifications",
         "colors": [
           {
-            "hex": "#060600",
+            "hex": "#006600",
             "rgb": [
-              6,
-              6,
+              0,
+              102,
               0
             ],
             "lab": [
-              1.5263,
-              -0.8343,
-              2.2707
+              36.9336,
+              -43.9772,
+              42.4446
             ],
             "role": "main_flag_field",
             "origin": "individual_svg_structure_review",
@@ -18875,16 +18875,16 @@
         },
         "field_colors": [
           {
-            "hex": "#060600",
+            "hex": "#006600",
             "rgb": [
-              6,
-              6,
+              0,
+              102,
               0
             ],
             "lab": [
-              1.5263,
-              -0.8343,
-              2.2707
+              36.9336,
+              -43.9772,
+              42.4446
             ],
             "role": "main_flag_field",
             "origin": "individual_svg_structure_review",
@@ -20790,16 +20790,16 @@
         ],
         "emblem_colors": [
           {
-            "hex": "#FD0",
+            "hex": "#FFDD00",
             "rgb": [
-              253,
-              0,
-              null
+              255,
+              221,
+              0
             ],
             "lab": [
-              null,
-              null,
-              null
+              88.4366,
+              -4.9472,
+              88.1982
             ],
             "role": "emblem_or_symbol_detail",
             "origin": "individual_svg_structure_review",
