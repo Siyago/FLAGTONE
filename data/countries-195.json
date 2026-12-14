@@ -26582,7 +26582,7 @@
       "ZM",
       "ZW"
     ],
-    "official_reference_documented": 4,
-    "note": "All 195 country SVGs have structural field/detail review. Official color references are recorded separately when found; official Pantone/textile/CIELAB references are not silently converted into HEX. Only the Saudi green currently has a verified official digital RGB/HEX specification."
+    "official_reference_documented": 5,
+    "note": "All 195 country SVGs have structural field/detail review. Official references are documented for Saudi Arabia, Sri Lanka, Mauritius, Qatar, and South Africa; only Saudi green currently has verified official digital RGB/HEX. Pantone/textile references are preserved as references and not converted into invented HEX values."
   }
 }
