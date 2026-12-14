@@ -84,9 +84,9 @@
     "total_countries": 195,
     "official_primary_source_verified": 1,
     "svg_palette_cross_checked": 9,
-    "svg_structure_cross_checked": 90,
-    "pending_individual_review": 95,
-    "last_updated_commit": "fa4c8459dd2b59922cd350f8eaa8029e381c2918",
+    "svg_structure_cross_checked": 105,
+    "pending_individual_review": 80,
+    "last_updated_commit": "35bb07b2bd29f938e9e7e6564e54259e9186f729",
     "note": "Artwork review is not equivalent to official national color verification; pending countries must not be treated as audited."
   }
 }
