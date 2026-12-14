@@ -130,6 +130,14 @@ export class Room {
       this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
     } else if (data.type === "guess" && room.status === "playing" && !player.submitted) {
       player.guess = Array.isArray(data.colors) ? data.colors.slice(0, 12) : null;
+    } else if (data.type === "scores" && player.host && room.status === "results") {
+      for (const item of (Array.isArray(data.scores) ? data.scores : [])) {
+        const target = room.players.find(p => p.id === item.id);
+        if (target) target.score += Math.max(0, Math.min(100, Number(item.points) || 0));
+      }
+      await this.save(room);
+      this.broadcast({ type: "room", room: this.publicRoom(room) });
+      return;
     } else if (data.type === "submit" && room.status === "playing") {
       player.guess = Array.isArray(data.colors) ? data.colors.slice(0, 12) : player.guess;
       player.submitted = true;
@@ -171,6 +179,7 @@ export class Room {
       answer: room.current?.answer || [],
       players: room.players.map(p => ({ id: p.id, name: p.name, guess: p.guess, submitted: p.submitted }))
     });
+    this.broadcast({ type: "room", room: this.publicRoom(room) });
   }
 
   async getRoom() { return this.state.storage.get("room"); }
