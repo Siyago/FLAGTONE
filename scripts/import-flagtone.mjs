@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import { hexToLab } from "../src/color-science.js";
 
 const SOURCE = "https://flags.page/wp-json/flagspage/v1/dataset.json";
-const OUTPUT = new URL("../data/flagtone-database.json", import.meta.url);
+const OUTPUT = new URL("../data/flags-page-supplement.json", import.meta.url);
 
 function listHex(value = "") {
   const found = String(value).match(/#[0-9a-f]{6}/gi) ?? [];
