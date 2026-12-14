@@ -16889,8 +16889,8 @@
               -44.2614,
               19.3701
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -16906,18 +16906,56 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/ng.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#008753",
+            "rgb": [
+              0,
+              135,
+              83
+            ],
+            "lab": [
+              49.4367,
+              -44.2614,
+              19.3701
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": []
       }
     },
     {
@@ -16947,297 +16985,8 @@
               12.2076,
               -56.2601
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#0000FF",
-            "rgb": [
-              0,
-              0,
-              255
-            ],
-            "lab": [
-              32.297,
-              79.1875,
-              -107.8602
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#00CCFF",
-            "rgb": [
-              0,
-              204,
-              255
-            ],
-            "lab": [
-              76.3143,
-              -24.3549,
-              -36.6764
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#00FF00",
-            "rgb": [
-              0,
-              255,
-              0
-            ],
-            "lab": [
-              87.7347,
-              -86.1827,
-              83.1793
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#17C0EB",
-            "rgb": [
-              23,
-              192,
-              235
-            ],
-            "lab": [
-              72.1449,
-              -24.3321,
-              -32.3595
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#510000",
-            "rgb": [
-              81,
-              0,
-              0
-            ],
-            "lab": [
-              14.1161,
-              34.836,
-              22.0626
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#910000",
-            "rgb": [
-              145,
-              0,
-              0
-            ],
-            "lab": [
-              29.4674,
-              52.5932,
-              42.9756
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#93BC30",
-            "rgb": [
-              147,
-              188,
-              48
-            ],
-            "lab": [
-              71.1339,
-              -33.0782,
-              61.9414
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#97C924",
-            "rgb": [
-              151,
-              201,
-              36
-            ],
-            "lab": [
-              75.1263,
-              -37.9617,
-              69.2362
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#9ECB34",
-            "rgb": [
-              158,
-              203,
-              52
-            ],
-            "lab": [
-              76.2093,
-              -35.4339,
-              65.7134
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#C6CB24",
-            "rgb": [
-              198,
-              203,
-              36
-            ],
-            "lab": [
-              78.9526,
-              -19.6825,
-              73.8188
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#C8A400",
-            "rgb": [
-              200,
-              164,
-              0
-            ],
-            "lab": [
-              68.6299,
-              0.618,
-              71.7962
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#CCD11E",
-            "rgb": [
-              204,
-              209,
-              30
-            ],
-            "lab": [
-              81.0344,
-              -20.2499,
-              77.0628
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#EDE71F",
-            "rgb": [
-              237,
-              231,
-              31
-            ],
-            "lab": [
-              89.5135,
-              -17.1234,
-              84.8099
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#FF6600",
-            "rgb": [
-              255,
-              102,
-              0
-            ],
-            "lab": [
-              62.3125,
-              55.0002,
-              71.3267
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#FFFF00",
-            "rgb": [
-              255,
-              255,
-              0
-            ],
-            "lab": [
-              97.1393,
-              -21.5537,
-              94.478
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#FF2A2A",
-            "rgb": [
-              255,
-              42,
-              42
-            ],
-            "lab": [
-              55.1651,
-              75.571,
-              54.0163
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#FF3A3A",
-            "rgb": [
-              255,
-              58,
-              58
-            ],
-            "lab": [
-              56.6822,
-              72.0987,
-              47.3151
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17253,18 +17002,108 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/ni.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#0067C6",
+            "rgb": [
+              0,
+              103,
+              198
+            ],
+            "lab": [
+              43.9095,
+              12.2076,
+              -56.2601
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": [
+          {
+            "hex": "#0255AA",
+            "rgb": [
+              2,
+              85,
+              170
+            ],
+            "lab": [
+              36.7634,
+              12.6862,
+              -51.4085
+            ],
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#F5F549",
+            "rgb": [
+              245,
+              245,
+              73
+            ],
+            "lab": [
+              93.9694,
+              -19.2411,
+              77.8791
+            ],
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#97C924",
+            "rgb": [
+              151,
+              201,
+              36
+            ],
+            "lab": [
+              75.1263,
+              -37.9617,
+              69.2362
+            ],
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ]
       }
     },
     {
@@ -17283,23 +17122,6 @@
         "palette_source": "iso3166-flags metadata dominant_colours; artwork values, not government specifications",
         "colors": [
           {
-            "hex": "#21468B",
-            "rgb": [
-              33,
-              70,
-              139
-            ],
-            "lab": [
-              30.7999,
-              12.5052,
-              -42.2579
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
             "hex": "#AE1C28",
             "rgb": [
               174,
@@ -17311,8 +17133,8 @@
               56.5208,
               32.5603
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17328,18 +17150,90 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#21468B",
+            "rgb": [
+              33,
+              70,
+              139
+            ],
+            "lab": [
+              30.7999,
+              12.5052,
+              -42.2579
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/nl.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#AE1C28",
+            "rgb": [
+              174,
+              28,
+              40
+            ],
+            "lab": [
+              37.8161,
+              56.5208,
+              32.5603
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#21468B",
+            "rgb": [
+              33,
+              70,
+              139
+            ],
+            "lab": [
+              30.7999,
+              12.5052,
+              -42.2579
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": []
       }
     },
     {
@@ -17358,23 +17252,6 @@
         "palette_source": "iso3166-flags metadata dominant_colours; artwork values, not government specifications",
         "colors": [
           {
-            "hex": "#002664",
-            "rgb": [
-              0,
-              38,
-              100
-            ],
-            "lab": [
-              17.0171,
-              15.5682,
-              -39.8644
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
             "hex": "#ED2939",
             "rgb": [
               237,
@@ -17386,8 +17263,8 @@
               71.4276,
               41.5412
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17403,18 +17280,90 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#002664",
+            "rgb": [
+              0,
+              38,
+              100
+            ],
+            "lab": [
+              17.0171,
+              15.5682,
+              -39.8644
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/no.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#ED2939",
+            "rgb": [
+              237,
+              41,
+              57
+            ],
+            "lab": [
+              51.7146,
+              71.4276,
+              41.5412
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#002664",
+            "rgb": [
+              0,
+              38,
+              100
+            ],
+            "lab": [
+              17.0171,
+              15.5682,
+              -39.8644
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": []
       }
     },
     {
@@ -17444,11 +17393,73 @@
               68.1923,
               57.2181
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
+          {
+            "hex": "#000063",
+            "rgb": [
+              0,
+              0,
+              99
+            ],
+            "lab": [
+              8.1338,
+              39.5697,
+              -53.8972
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "color_audit": {
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
+          "official_specification": "not_verified",
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/np.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#CE0000",
+            "rgb": [
+              206,
+              0,
+              0
+            ],
+            "lab": [
+              42.953,
+              68.1923,
+              57.2181
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#000063",
+            "rgb": [
+              0,
+              0,
+              99
+            ],
+            "lab": [
+              8.1338,
+              39.5697,
+              -53.8972
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": [
           {
             "hex": "#FFFFFF",
             "rgb": [
@@ -17461,18 +17472,12 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
-        ],
-        "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+        ]
       }
     },
     {
@@ -17502,8 +17507,8 @@
               24.5254,
               -48.0846
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17519,11 +17524,56 @@
               17.255,
               79.5633
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "color_audit": {
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
+          "official_specification": "not_verified",
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/nr.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#002170",
+            "rgb": [
+              0,
+              33,
+              112
+            ],
+            "lab": [
+              16.7824,
+              24.5254,
+              -48.0846
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
+          {
+            "hex": "#FFB20D",
+            "rgb": [
+              255,
+              178,
+              13
+            ],
+            "lab": [
+              77.9546,
+              17.255,
+              79.5633
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": [
           {
             "hex": "#FFFFFF",
             "rgb": [
@@ -17536,18 +17586,12 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
-        ],
-        "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+        ]
       }
     },
     {
@@ -17577,42 +17621,53 @@
               27.8209,
               -52.8079
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
-          },
+          }
+        ],
+        "color_audit": {
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
+          "official_specification": "not_verified",
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/nz.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
           {
-            "hex": "#012169",
+            "hex": "#00247D",
             "rgb": [
-              1,
-              33,
-              105
+              0,
+              36,
+              125
             ],
             "lab": [
-              16.0728,
-              21.5969,
-              -44.6918
+              18.9788,
+              27.8209,
+              -52.8079
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
-          },
+          }
+        ],
+        "emblem_colors": [
           {
-            "hex": "#C8102E",
+            "hex": "#FFFFFF",
             "rgb": [
-              200,
-              16,
-              46
+              255,
+              255,
+              255
             ],
             "lab": [
-              42.5384,
-              65.8926,
-              35.7143
+              100,
+              0,
+              0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17628,35 +17683,12 @@
               66.2649,
               38.768
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#FFFFFF",
-            "rgb": [
-              255,
-              255,
-              255
-            ],
-            "lab": [
-              100,
-              0,
-              0
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
-        ],
-        "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+        ]
       }
     },
     {
@@ -17675,40 +17707,6 @@
         "palette_source": "iso3166-flags metadata dominant_colours; artwork values, not government specifications",
         "colors": [
           {
-            "hex": "#009025",
-            "rgb": [
-              0,
-              144,
-              37
-            ],
-            "lab": [
-              51.9261,
-              -54.3556,
-              45.1034
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#EF0000",
-            "rgb": [
-              239,
-              0,
-              0
-            ],
-            "lab": [
-              49.9263,
-              76.2585,
-              63.9862
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
             "hex": "#EF2D29",
             "rgb": [
               239,
@@ -17720,8 +17718,8 @@
               70.5768,
               50.7489
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17737,18 +17735,108 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#009025",
+            "rgb": [
+              0,
+              144,
+              37
+            ],
+            "lab": [
+              51.9261,
+              -54.3556,
+              45.1034
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/om.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#EF2D29",
+            "rgb": [
+              239,
+              45,
+              41
+            ],
+            "lab": [
+              52.2794,
+              70.5768,
+              50.7489
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#009025",
+            "rgb": [
+              0,
+              144,
+              37
+            ],
+            "lab": [
+              51.9261,
+              -54.3556,
+              45.1034
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": [
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ]
       }
     },
     {
@@ -17778,8 +17866,8 @@
               -37.7248,
               35.2697
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17795,18 +17883,56 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/pk.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#0C590B",
+            "rgb": [
+              12,
+              89,
+              11
+            ],
+            "lab": [
+              32.3619,
+              -37.7248,
+              35.2697
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": []
       }
     },
     {
@@ -17825,36 +17951,19 @@
         "palette_source": "iso3166-flags metadata dominant_colours; artwork values, not government specifications",
         "colors": [
           {
-            "hex": "#0000AB",
+            "hex": "#FFFFFF",
             "rgb": [
-              0,
-              0,
-              171
+              255,
+              255,
+              255
             ],
             "lab": [
-              19.799,
-              58.6958,
-              -79.9487
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#D80000",
-            "rgb": [
-              216,
+              100,
               0,
               0
             ],
-            "lab": [
-              45.0869,
-              70.6606,
-              59.2892
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17870,11 +17979,37 @@
               71.3969,
               59.907
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
+          {
+            "hex": "#0000AB",
+            "rgb": [
+              0,
+              0,
+              171
+            ],
+            "lab": [
+              19.799,
+              58.6958,
+              -79.9487
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "color_audit": {
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
+          "official_specification": "not_verified",
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/pa.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
           {
             "hex": "#FFFFFF",
             "rgb": [
@@ -17887,18 +18022,82 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#DB0000",
+            "rgb": [
+              219,
+              0,
+              0
+            ],
+            "lab": [
+              45.7234,
+              71.3969,
+              59.907
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#0000AB",
+            "rgb": [
+              0,
+              0,
+              171
+            ],
+            "lab": [
+              19.799,
+              58.6958,
+              -79.9487
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
-        "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+        "emblem_colors": [
+          {
+            "hex": "#DB0000",
+            "rgb": [
+              219,
+              0,
+              0
+            ],
+            "lab": [
+              45.7234,
+              71.3969,
+              59.907
+            ],
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#0000AB",
+            "rgb": [
+              0,
+              0,
+              171
+            ],
+            "lab": [
+              19.799,
+              58.6958,
+              -79.9487
+            ],
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ]
       }
     },
     {
@@ -17928,8 +18127,8 @@
               69.8989,
               46.44
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -17945,18 +18144,56 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/pe.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#D91023",
+            "rgb": [
+              217,
+              16,
+              35
+            ],
+            "lab": [
+              45.9729,
+              69.8989,
+              46.44
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": []
       }
     },
     {
@@ -17986,8 +18223,8 @@
               31.5062,
               -63.6544
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -18003,25 +18240,8 @@
               67.0549,
               41.9364
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
-            "confidence": "artwork_reference",
-            "official": false
-          },
-          {
-            "hex": "#FCD116",
-            "rgb": [
-              252,
-              209,
-              22
-            ],
-            "lab": [
-              85.1789,
-              0.0518,
-              83.4825
-            ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -18037,18 +18257,91 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
         "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
           "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/ph.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#0038A8",
+            "rgb": [
+              0,
+              56,
+              168
+            ],
+            "lab": [
+              28.5231,
+              31.5062,
+              -63.6544
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#CE1126",
+            "rgb": [
+              206,
+              17,
+              38
+            ],
+            "lab": [
+              43.7516,
+              67.0549,
+              41.9364
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": [
+          {
+            "hex": "#FCD116",
+            "rgb": [
+              252,
+              209,
+              22
+            ],
+            "lab": [
+              85.1789,
+              0.0518,
+              83.4825
+            ],
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ]
       }
     },
     {
@@ -18078,11 +18371,39 @@
               -16.2746,
               -29.2692
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
-          },
+          }
+        ],
+        "color_audit": {
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
+          "official_specification": "not_verified",
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/pw.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#4AADD6",
+            "rgb": [
+              74,
+              173,
+              214
+            ],
+            "lab": [
+              66.6685,
+              -16.2746,
+              -29.2692
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": [
           {
             "hex": "#FFDE00",
             "rgb": [
@@ -18095,18 +18416,12 @@
               -5.4487,
               88.3773
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
-        ],
-        "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+        ]
       }
     },
     {
@@ -18136,11 +18451,73 @@
               0.1391,
               -0.3785
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
+          {
+            "hex": "#FF0000",
+            "rgb": [
+              255,
+              0,
+              0
+            ],
+            "lab": [
+              53.2408,
+              80.0925,
+              67.2032
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "color_audit": {
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
+          "official_specification": "not_verified",
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/pg.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
+          {
+            "hex": "#000001",
+            "rgb": [
+              0,
+              0,
+              1
+            ],
+            "lab": [
+              0.0198,
+              0.1391,
+              -0.3785
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#FF0000",
+            "rgb": [
+              255,
+              0,
+              0
+            ],
+            "lab": [
+              53.2408,
+              80.0925,
+              67.2032
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          }
+        ],
+        "emblem_colors": [
           {
             "hex": "#FFCC00",
             "rgb": [
@@ -18153,8 +18530,8 @@
               3.6798,
               85.2175
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           },
@@ -18170,18 +18547,12 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "emblem_or_symbol_detail",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
-        ],
-        "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+        ]
       }
     },
     {
@@ -18200,6 +18571,23 @@
         "palette_source": "iso3166-flags metadata dominant_colours; artwork values, not government specifications",
         "colors": [
           {
+            "hex": "#FFFFFF",
+            "rgb": [
+              255,
+              255,
+              255
+            ],
+            "lab": [
+              100,
+              0,
+              0
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
             "hex": "#DC143C",
             "rgb": [
               220,
@@ -18211,11 +18599,20 @@
               70.9211,
               33.5997
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
-          },
+          }
+        ],
+        "color_audit": {
+          "status": "svg_structure_cross_checked",
+          "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
+          "official_specification": "not_verified",
+          "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/pl.svg",
+          "note": "Artwork-derived digital colors only; not an official national color specification."
+        },
+        "field_colors": [
           {
             "hex": "#FFFFFF",
             "rgb": [
@@ -18228,18 +18625,30 @@
               0,
               0
             ],
-            "role": "unverified_artwork_palette",
-            "origin": "svg_or_raster_metadata",
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
+            "confidence": "artwork_reference",
+            "official": false
+          },
+          {
+            "hex": "#DC143C",
+            "rgb": [
+              220,
+              20,
+              60
+            ],
+            "lab": [
+              47.0364,
+              70.9211,
+              33.5997
+            ],
+            "role": "main_flag_field",
+            "origin": "individual_svg_structure_review",
             "confidence": "artwork_reference",
             "official": false
           }
         ],
-        "color_audit": {
-          "status": "pending",
-          "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "Not yet individually checked against source SVG and primary national specification."
-        }
+        "emblem_colors": []
       }
     },
     {
@@ -23354,8 +23763,8 @@
     "total_countries": 195,
     "official_primary_source_verified": 1,
     "svg_palette_cross_checked": 9,
-    "svg_structure_cross_checked": 120,
-    "pending_individual_review": 65,
+    "svg_structure_cross_checked": 135,
+    "pending_individual_review": 50,
     "first_audit_batch": [
       "SA",
       "BR",
@@ -23503,6 +23912,23 @@
       "MY",
       "NA",
       "NE"
+    ],
+    "tenth_audit_batch": [
+      "NG",
+      "NI",
+      "NL",
+      "NO",
+      "NP",
+      "NR",
+      "NZ",
+      "OM",
+      "PK",
+      "PA",
+      "PE",
+      "PH",
+      "PW",
+      "PG",
+      "PL"
     ]
   }
 }
