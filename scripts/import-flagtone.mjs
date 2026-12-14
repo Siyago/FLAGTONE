@@ -1,4 +1,5 @@
 import fs from "node:fs/promises";
+import { hexToLab } from "../src/color-science.js";
 
 const SOURCE = "https://flags.page/wp-json/flagspage/v1/dataset.json";
 const OUTPUT = new URL("../data/flagtone-database.json", import.meta.url);
@@ -30,7 +31,7 @@ function normalize(row) {
     colors: hexes.map(hex => ({
       hex,
       rgb: rgb(hex),
-      lab: null,
+      lab: hexToLab(hex),
       role: "unspecified",
       origin: "source_hex",
       confidence: official === "yes" || official === "official" ? "source_claimed_official_needs_primary_source_check" : "reference",
