@@ -1,38 +1,54 @@
 {
   "project": "FLAGTONE",
-  "dataset_version": "0.1.0",
-  "status": "awaiting_verified_import",
-  "scope": {
-    "level": "all",
-    "includes": [
-      "sovereign_states",
-      "territories",
-      "dependencies",
-      "subdivisions",
-      "other_flag_bearing_entities"
-    ],
-    "disputed_entities": "included_with_explicit_status_metadata"
+  "dataset_version": "0.3.0",
+  "status": "artwork_palette_dataset_imported_primary_source_verification_pending",
+  "scope": "all_available_iso3166_1_2_3_flag_assets_in_source_catalog",
+  "coverage": {
+    "iso3166_1": 263,
+    "iso3166_2": 2843,
+    "iso3166_3": 24,
+    "total": 3130
   },
-  "source": null,
-  "stats": {
-    "records": 0,
-    "records_with_colors": 0,
-    "records_without_colors": 0,
-    "colors_total": 0,
-    "official_colors": 0,
-    "artwork_reference_colors": 0,
-    "needs_review": 0
+  "palette": {
+    "colors_total": 19782,
+    "records_without_palette": 959,
+    "lab": "CIELAB D65",
+    "origin": "upstream dominant_colours metadata",
+    "all_values_are_artwork_references": true
   },
+  "source": {
+    "name": "amckenna41/iso3166-flags",
+    "url": "https://github.com/amckenna41/iso3166-flags",
+    "license": "MIT for repository dataset/code; upstream artwork rights may vary"
+  },
+  "files": [
+    "data/iso3166-1.json",
+    "data/iso3166-2/part-01.json",
+    "data/iso3166-2/part-02.json",
+    "data/iso3166-2/part-03.json",
+    "data/iso3166-2/part-04.json",
+    "data/iso3166-2/part-05.json",
+    "data/iso3166-2/part-06.json",
+    "data/iso3166-2/part-07.json",
+    "data/iso3166-2/part-08.json",
+    "data/iso3166-2/part-09.json",
+    "data/iso3166-2/part-10.json",
+    "data/iso3166-2/part-11.json",
+    "data/iso3166-2/part-12.json",
+    "data/iso3166-2/part-13.json",
+    "data/iso3166-2/part-14.json",
+    "data/iso3166-2/part-15.json",
+    "data/iso3166-2/part-16.json",
+    "data/iso3166-2/part-17.json",
+    "data/iso3166-2/part-18.json",
+    "data/iso3166-2/part-19.json",
+    "data/iso3166-3.json"
+  ],
   "color_policy": {
-    "missing_values": "null; never infer",
-    "official_claim_requires": "primary_source_or_official_regulatory_document",
-    "artwork_extraction_is_not_official": true,
-    "spaces": {
-      "source": "sRGB",
-      "comparison": "CIELAB D65",
-      "distance": "CIEDE2000"
-    }
+    "missing_values_remain_missing": true,
+    "official_colors_only_when_supported_by_primary_source": true,
+    "artwork_palette_is_not_official_specification": true,
+    "comparison": "CIEDE2000"
   },
-  "records": [],
-  "note": "Empty initial manifest. No flag records have been imported or audited yet."
+  "note": "Includes ISO 3166-1, ISO 3166-2 and ISO 3166-3 flag assets present in the source catalog. This does not claim coverage of every non-ISO flag worldwide. Entity names and political-status labels require a separate authoritative metadata join."
 }
