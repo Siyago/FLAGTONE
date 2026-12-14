@@ -1,0 +1,38 @@
+{
+  "project": "FLAGTONE",
+  "dataset_version": "0.1.0",
+  "status": "awaiting_verified_import",
+  "scope": {
+    "level": "all",
+    "includes": [
+      "sovereign_states",
+      "territories",
+      "dependencies",
+      "subdivisions",
+      "other_flag_bearing_entities"
+    ],
+    "disputed_entities": "included_with_explicit_status_metadata"
+  },
+  "source": null,
+  "stats": {
+    "records": 0,
+    "records_with_colors": 0,
+    "records_without_colors": 0,
+    "colors_total": 0,
+    "official_colors": 0,
+    "artwork_reference_colors": 0,
+    "needs_review": 0
+  },
+  "color_policy": {
+    "missing_values": "null; never infer",
+    "official_claim_requires": "primary_source_or_official_regulatory_document",
+    "artwork_extraction_is_not_official": true,
+    "spaces": {
+      "source": "sRGB",
+      "comparison": "CIELAB D65",
+      "distance": "CIEDE2000"
+    }
+  },
+  "records": [],
+  "note": "Empty initial manifest. No flag records have been imported or audited yet."
+}
