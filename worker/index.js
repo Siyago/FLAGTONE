@@ -123,6 +123,7 @@ export class Room {
         public: { countryId: data.flag?.id, imageUrl: data.flag?.image_url, fieldCount: data.flag?.field_colors?.length, duration: 45 },
         answer: data.flag?.field_colors || [],
         memorizeSeconds: Math.max(0, Math.min(1800, Number(data.memorizeSeconds ?? 120))),
+        colorSeconds: Math.max(0, Math.min(1800, Number(data.colorSeconds ?? 120))),
         phase: "memorize",
         deadline: Number(data.memorizeSeconds ?? 120) > 0 ? Date.now() + Math.max(0, Math.min(1800, Number(data.memorizeSeconds ?? 120))) * 1000 : null
       };
@@ -133,9 +134,9 @@ export class Room {
       
     } else if (data.type === "memorize-end" && player.host && room.status === "playing" && room.current?.phase === "memorize") {
       room.current.phase = "playing";
-      room.current.deadline = Date.now() + 48000;
+      room.current.deadline = room.current.colorSeconds > 0 ? Date.now() + room.current.colorSeconds * 1000 + 3000 : null;
       await this.save(room);
-      await this.state.storage.setAlarm(room.current.deadline);
+      if (room.current.deadline) await this.state.storage.setAlarm(room.current.deadline); else await this.state.storage.deleteAlarm();
       this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
       return;
     } else if (data.type === "guess" && room.status === "playing" && !player.submitted) {
@@ -180,7 +181,7 @@ export class Room {
       room.current.phase = "playing";
       room.current.deadline = Date.now() + 48000;
       await this.save(room);
-      await this.state.storage.setAlarm(room.current.deadline);
+      if (room.current.deadline) await this.state.storage.setAlarm(room.current.deadline); else await this.state.storage.deleteAlarm();
       this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
       return;
     }
