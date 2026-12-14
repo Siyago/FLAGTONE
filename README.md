@@ -1,44 +1,58 @@
 # FLAGTONE
 
-FLAGTONE is a multiplayer flag-colour precision game. This repository currently establishes the data pipeline and colour-scoring foundation; it does **not** yet contain a completed world flag database.
+FLAGTONE is a multiplayer flag-colour precision game. This repository contains the first imported colour-reference database and the colour-scoring foundation.
 
-## Data scope
+## Imported coverage
 
-The target scope is `all`: sovereign states, territories, dependencies, subdivisions, and other flag-bearing entities where a usable, attributable source exists. Disputed or politically sensitive status is represented as metadata rather than silently excluding an entity.
+The current database contains **3,130 flag assets** from the ISO 3166-1/2/3 catalog:
 
-## Data quality rules
+| Dataset | Records |
+|---|---:|
+| ISO 3166-1 country/territory and reserved-code flags | 263 |
+| ISO 3166-2 regional/subdivision flags | 2,843 |
+| ISO 3166-3 formerly used country flags | 24 |
+| **Total** | **3,130** |
 
-- Never invent missing HEX, Pantone, or official specifications.
-- A HEX sampled from an SVG/artwork is a digital artwork reference, not automatically an official national colour.
-- Preserve provenance per colour: source URL, extraction method, confidence, and official-status evidence.
-- Keep emblem details, field colours, gradients, and tiny decorative artefacts distinguishable.
-- Store sRGB, derived CIELAB (D65), and use CIEDE2000 for gameplay scoring.
+The source metadata contains **19,782 colour values** across these records. CIELAB D65 values are precomputed for the imported HEX values.
 
-## Current status
+This is a broad ISO flag catalogue, not literally every flag in existence. Non-ISO organizations, cities, movements, historical subnational entities and other vexillological categories still need separate sourced collections.
 
-The repository is at the foundation stage. The published flags.page dataset advertises a structured national-flag specification dataset and a JSON API. Its documentation states CC-BY 4.0 and requires attribution. The first import must be run and audited before any record count or completeness claim is made.
+## Data files
 
-## Source
+- `data/flagtone-database.json` — master manifest, counts, source policy and file index.
+- `data/iso3166-1.json` — ISO 3166-1 records.
+- `data/iso3166-2/part-01.json` … `part-19.json` — all 2,843 ISO 3166-2 subdivision records, split into manageable files.
+- `data/iso3166-3.json` — formerly used country records.
+- `scripts/import-flagtone.mjs` — importer for flags.page national flag specifications.
+- `src/color-science.js` — sRGB → CIELAB (D65) and CIEDE2000 implementation.
+- `tests/color-science.test.mjs` — published CIEDE2000 reference-pair test.
 
-- flags.page dataset documentation: https://flags.page/en/flag-data/
-- Dataset API: https://flags.page/wp-json/flagspage/v1/dataset.json
-- Required attribution: `Flag data by flags.page (https://flags.page), CC-BY 4.0.`
+Each palette entry retains HEX, RGB, Lab, origin, confidence, and an explicit `official: false` marker. All current ISO catalogue palettes are artwork references, not automatic claims of official government colours. Missing palettes remain missing.
 
-Artwork and supplementary datasets may carry separate licences; check each upstream source before redistributing its files.
+## Sources and licensing
 
-## Files
+1. **ISO flag catalogue:** https://github.com/amckenna41/iso3166-flags  
+   Its metadata provides the ISO 3166-1/2/3 file inventory and artwork palette values. The repository is MIT-licensed; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Individual upstream artwork may have additional terms.
+2. **National flag specification supplement:** https://flags.page/en/flag-data/  
+   API: https://flags.page/wp-json/flagspage/v1/dataset.json  
+   License: CC-BY 4.0. Required attribution: “Flag data by flags.page (https://flags.page), CC-BY 4.0.”
 
-- `data/flagtone-database.json` — explicit empty manifest until a real import is completed.
-- `scripts/import-flagtone.mjs` — imports the flags.page dataset without fabricating missing values.
-- `src/color-science.js` — sRGB → CIELAB and CIEDE2000 implementation.
-- `tests/color-science.test.mjs` — reference test for the CIEDE2000 implementation.
+## Accuracy and data policy
 
-## Import
+- SVG/raster palette colours describe the artwork file, not necessarily a legally specified national colour.
+- A colour is marked official only after checking a primary government or regulatory source.
+- Do not invent missing HEX, Pantone, or official specifications.
+- The ISO catalogue's `quality` metric is preserved as supplied; it is not interpreted as colour area coverage.
+- The imported records currently use ISO codes as stable IDs. Human-readable names and political-status labels need an authoritative metadata join before being shown to players.
+- SVG palettes may contain emblem details, anti-aliasing or decorative colours. A future refinement should classify field colours versus emblem/details and retain source evidence.
 
-Requires Node.js 18+ and network access:
+## Run locally
+
+Requires Node.js 18+:
 
 ```bash
-node scripts/import-flagtone.mjs
+npm test
+npm run import:flags
 ```
 
-The importer writes `data/flagtone-database.json` and prints audit counts. Review the generated report before using the data in production.
+The flags.page importer writes `data/flagtone-database.json`; use it as a supplementary national-specification source rather than overwriting the ISO catalogue manifest.
