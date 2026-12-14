@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { tmpdir } from 'node:os';
 
 const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-const match = html.match(/<script type="module">([\\s\\S]*?)<\\/script>/);
+const match = html.match(/<script type="module">([\s\S]*?)<\/script>/);
 if (!match) throw new Error('Could not find the browser module script in index.html');
 const file = resolve(tmpdir(), 'flagtone-browser-check.mjs');
 writeFileSync(file, match[1]);
