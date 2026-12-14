@@ -13496,9 +13496,10 @@
         "color_audit": {
           "status": "svg_structure_cross_checked",
           "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
-          "official_specification": "not_verified",
+          "official_specification": "official_reference_documented_non_hex_or_standard_values",
           "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/lk.svg",
-          "note": "Artwork-derived digital colors only; not an official national color specification."
+          "note": "Artwork-derived digital colors only; not an official national color specification.",
+          "official_specification_url": "https://slsi.lk/web/wp-content/uploads/2023/01/sls_1_2020_National-Flag.pdf"
         },
         "field_colors": [
           {
@@ -13588,7 +13589,57 @@
             "confidence": "artwork_reference",
             "official": false
           }
-        ]
+        ],
+        "official_color_reference": {
+          "authority": "Sri Lanka Standards Institution",
+          "document": "SLS 1:2020 — National Flag, Table 1",
+          "url": "https://slsi.lk/web/wp-content/uploads/2023/01/sls_1_2020_National-Flag.pdf",
+          "kind": "official_standard_with_Pantone_and_CIELAB",
+          "colors": [
+            {
+              "name": "Red",
+              "pantone": "19-1863 TCX",
+              "lab": [
+                33.16,
+                44.22,
+                17.87
+              ]
+            },
+            {
+              "name": "Saffron",
+              "pantone": "16-1164 TCX",
+              "lab": [
+                59.16,
+                37.52,
+                66.5
+              ]
+            },
+            {
+              "name": "Green",
+              "pantone": "18-5322 TCX",
+              "lab": [
+                37.53,
+                -27.56,
+                1.05
+              ]
+            },
+            {
+              "name": "Yellow",
+              "pantone": "14-0957 TCX",
+              "lab": [
+                76.67,
+                15.56,
+                76.7
+              ]
+            },
+            {
+              "name": "Black",
+              "pantone": null,
+              "note": "No numeric Pantone/CIELAB value specified in Table 1"
+            }
+          ],
+          "tolerance": "ΔE00 ≤ 1.5; spectrometer readings"
+        }
       }
     },
     {
@@ -16159,9 +16210,10 @@
         "color_audit": {
           "status": "svg_structure_cross_checked",
           "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
-          "official_specification": "not_verified",
+          "official_specification": "official_reference_documented_non_hex_or_standard_values",
           "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/mu.svg",
-          "note": "Artwork-derived digital colors only; not an official national color specification."
+          "note": "Artwork-derived digital colors only; not an official national color specification.",
+          "official_specification_url": "https://www.govmu.org/EN/Documents/The%20National%20Flag%20Regulations.pdf"
         },
         "field_colors": [
           {
@@ -16233,7 +16285,31 @@
             "official": false
           }
         ],
-        "emblem_colors": []
+        "emblem_colors": [],
+        "official_color_reference": {
+          "authority": "Government of Mauritius",
+          "document": "National Flag (Standard Size and Dimension, Colour Codes and Materials) Regulations 2016, Schedule Part II",
+          "url": "https://www.govmu.org/EN/Documents/The%20National%20Flag%20Regulations.pdf",
+          "kind": "official_regulation_Pantone_Fashion_Home_Cotton",
+          "colors": [
+            {
+              "name": "Red",
+              "pantone": "18-1664 TC"
+            },
+            {
+              "name": "Blue",
+              "pantone": "19-3939 TC"
+            },
+            {
+              "name": "Yellow",
+              "pantone": "14-0957 TC"
+            },
+            {
+              "name": "Green",
+              "pantone": "17-6030 TC"
+            }
+          ]
+        }
       }
     },
     {
@@ -19329,9 +19405,10 @@
         "color_audit": {
           "status": "svg_structure_cross_checked",
           "source_method": "Individual SVG element and geometry review; full-field regions separated from emblem/symbol details; no area weighting",
-          "official_specification": "not_verified",
+          "official_specification": "official_reference_documented_non_hex_or_standard_values",
           "source_url": "https://github.com/amckenna41/iso3166-flags/blob/main/iso3166-1-flags/qa.svg",
-          "note": "Artwork-derived digital colors only; not an official national color specification."
+          "note": "Artwork-derived digital colors only; not an official national color specification.",
+          "official_specification_url": "https://mofa.gov.qa/en/state-of-qatar/Key-Facts-and-Information/national-flag"
         },
         "field_colors": [
           {
@@ -19369,7 +19446,23 @@
             "official": false
           }
         ],
-        "emblem_colors": []
+        "emblem_colors": [],
+        "official_color_reference": {
+          "authority": "Ministry of Foreign Affairs, State of Qatar",
+          "document": "National Flag specifications under Law No. 14 of 2012",
+          "url": "https://mofa.gov.qa/en/state-of-qatar/Key-Facts-and-Information/national-flag",
+          "kind": "official_law_reference_with_Pantone",
+          "colors": [
+            {
+              "name": "Al Adam (maroon)",
+              "pantone": "1955 C"
+            },
+            {
+              "name": "White",
+              "pantone": "Pantone White"
+            }
+          ]
+        }
       }
     },
     {
@@ -25690,8 +25783,9 @@
         "color_audit": {
           "status": "svg_palette_cross_checked",
           "source_method": "SVG fill metadata cross-check; no pixel-area inference",
-          "official_specification": "not_verified",
-          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present."
+          "official_specification": "official_reference_documented_non_hex_or_standard_values",
+          "note": "SVG fill palette cross-checked for this first audit batch; emblem/detail colors may be present.",
+          "official_specification_url": "https://www.gov.za/tn/about-sa/national-flag"
         },
         "field_colors": [
           {
@@ -25797,7 +25891,45 @@
             "official": false
           }
         ],
-        "emblem_colors": []
+        "emblem_colors": [],
+        "official_color_reference": {
+          "authority": "South African Government and Constitution, Schedule 1",
+          "document": "National Flag specifications; government textile colour references",
+          "url": "https://www.gov.za/tn/about-sa/national-flag",
+          "constitution_url": "https://www.justice.gov.za/legislation/constitution/SAConstitution-web-eng.pdf",
+          "kind": "official_textile_colour_codes_and_constitutional_colour_names",
+          "colors": [
+            {
+              "name": "Green",
+              "textile_code": "CKS 42 c Spectrum green",
+              "approximate_pantone": "3415 C"
+            },
+            {
+              "name": "Black",
+              "textile_code": "CKS 401 c Blue black"
+            },
+            {
+              "name": "White",
+              "textile_code": "CKS 701 c National flag white"
+            },
+            {
+              "name": "Gold",
+              "textile_code": "CKS 724 c Gold yellow",
+              "approximate_pantone": "1235 C"
+            },
+            {
+              "name": "Red",
+              "textile_code": "CKS 750 c Chilli red",
+              "approximate_pantone": "179 C"
+            },
+            {
+              "name": "Blue",
+              "textile_code": "CKS 762 c National flag blue",
+              "approximate_pantone": "Reflex Blue C"
+            }
+          ],
+          "note": "Approximate Pantone equivalents are explicitly identified as approximate by the government source; no HEX/RGB values inferred."
+        }
       }
     },
     {
@@ -26449,6 +26581,8 @@
       "YE",
       "ZM",
       "ZW"
-    ]
+    ],
+    "official_reference_documented": 4,
+    "note": "All 195 country SVGs have structural field/detail review. Official color references are recorded separately when found; official Pantone/textile/CIELAB references are not silently converted into HEX. Only the Saudi green currently has a verified official digital RGB/HEX specification."
   }
 }
