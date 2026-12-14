@@ -11,6 +11,9 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     if (request.method === "OPTIONS") return new Response(null, { headers: cors });
+    if (url.pathname === "/health" && request.method === "GET") {
+      return json({ ok: true, service: "flagtone-rooms", durableObjects: "configured" });
+    }
     const match = url.pathname.match(/^\/api\/rooms(?:\/([A-Z0-9]{6})(?:\/(join|ws))?)?$/);
     if (!match) return json({ error: "Not found" }, 404);
 
