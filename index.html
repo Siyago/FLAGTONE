@@ -46,7 +46,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:18px;ma
 <script type="module">
 import { hexToLab, deltaE00 } from './src/color-science.js';
 const DATA_URL='./data/countries-195.json';
-let records=[], current=null, guesses=[], seconds=ROUND_SECONDS, tick=null, round=0, score=0, playing=false, phase='idle', memorizeSeconds=120, colorSeconds=120;
+let records=[], current=null, guesses=[], seconds=120, tick=null, round=0, score=0, playing=false, phase='idle', memorizeSeconds=120, colorSeconds=120;
 let onlineState=null, onlineSocket=null, onlineRoom=null;
 const $=id=>document.getElementById(id);
 const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));
