@@ -70,5 +70,14 @@
     "status": "created_country_only_dataset",
     "naming_source": "mledoze/countries",
     "note": "Use this file as the game country list. The wider ISO asset archive remains for research only."
+  },
+  "color_audit": {
+    "path": "data/countries-195.json",
+    "total_countries": 195,
+    "official_primary_source_verified": 1,
+    "svg_palette_cross_checked": 9,
+    "pending_individual_review": 185,
+    "first_verified_country": "SA",
+    "policy": "Artwork-derived palette values are not official specifications. Country flag colors require primary-source verification; emblem/detail colors must be separated from field colors."
   }
 }
