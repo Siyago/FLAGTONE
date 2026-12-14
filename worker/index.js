@@ -122,12 +122,15 @@ export class Room {
       room.current = {
         public: { countryId: data.flag?.id, imageUrl: data.flag?.image_url, fieldCount: data.flag?.field_colors?.length, duration: 45 },
         answer: data.flag?.field_colors || [],
-        deadline: Date.now() + 48000
+        memorizeSeconds: Math.max(0, Math.min(1800, Number(data.memorizeSeconds ?? 120))),
+        phase: "memorize",
+        deadline: Number(data.memorizeSeconds ?? 120) > 0 ? Date.now() + Math.max(0, Math.min(1800, Number(data.memorizeSeconds ?? 120))) * 1000 : null
       };
       room.players.forEach(p => { p.guess = null; p.submitted = false; });
       await this.save(room);
-      await this.state.storage.setAlarm(room.current.deadline);
-      this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
+      if (room.current.deadline) await this.state.storage.setAlarm(room.current.deadline);
+      this.broadcast({ type: "round-memorize", round: room.round, memorizeSeconds: room.current.memorizeSeconds, flag: room.current.public, players: this.publicRoom(room).players });
+      if (room.current.memorizeSeconds === 0) this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
     } else if (data.type === "guess" && room.status === "playing" && !player.submitted) {
       player.guess = Array.isArray(data.colors) ? data.colors.slice(0, 12) : null;
     } else if (data.type === "scores" && player.host && room.status === "results") {
@@ -165,7 +168,16 @@ export class Room {
 
   async alarm() {
     const room = await this.getRoom();
-    if (room?.status === "playing") await this.finish(room, true);
+    if (!room || room.status !== "playing" || !room.current) return;
+    if (room.current.phase === "memorize") {
+      room.current.phase = "playing";
+      room.current.deadline = Date.now() + 48000;
+      await this.save(room);
+      await this.state.storage.setAlarm(room.current.deadline);
+      this.broadcast({ type: "round-start", round: room.round, flag: room.current.public, players: this.publicRoom(room).players });
+      return;
+    }
+    await this.finish(room, true);
   }
 
   async finish(room, timedOut) {
