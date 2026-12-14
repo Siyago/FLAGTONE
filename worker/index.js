@@ -29,7 +29,7 @@ export default {
     if (!code) return json({ error: "Room code required" }, 400);
     const stub = env.ROOMS.get(env.ROOMS.idFromName(code));
     if (request.method === "GET" && match[2] === "ws") {
-      return stub.fetch(request);
+      return stub.fetch(new Request("https://room.internal/ws" + url.search, request));
     }
     if (request.method === "GET") return stub.fetch("https://room.internal/state");
     if (request.method === "POST" && match[2] === "join") {
