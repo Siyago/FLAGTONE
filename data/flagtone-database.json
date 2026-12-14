@@ -81,7 +81,7 @@
     "policy": "All playable-country SVG palettes have been reviewed and separated into main flag fields and emblem/detail colors. Artwork values are not official national color specifications; only primary-source-supported values are labeled official.",
     "svg_structure_cross_checked": 185,
     "last_updated_commit": "0ae5b3a2113bafb6b7d0feadc87107477b3de480",
-    "official_reference_documented": 4
+    "official_reference_documented": 5
   },
   "color_audit_summary": {
     "total_countries": 195,
@@ -89,14 +89,14 @@
     "svg_palette_cross_checked": 9,
     "svg_structure_cross_checked": 185,
     "pending_individual_review": 0,
-    "last_updated_commit": "d82964d60ab015b6fcd379c5794759a3ef658923",
+    "last_updated_commit": "3f5da9377180e2ee288026057e03a77c828686ea",
     "validation": {
       "unique_iso_codes": 195,
       "missing_color_arrays": 0,
       "invalid_color_records": 0,
       "field_colors_match_game_colors": true
     },
-    "note": "All 195 country SVGs have structural field/detail review. Official references are separately recorded for Saudi Arabia, Sri Lanka, Mauritius, Qatar, and South Africa; only Saudi green currently has verified official digital RGB/HEX. Pantone/textile references are not converted into invented HEX values.",
-    "official_reference_documented": 4
+    "note": "All 195 country SVGs have structural field/detail review. Official references are documented for Saudi Arabia, Sri Lanka, Mauritius, Qatar, and South Africa; only Saudi green currently has verified official digital RGB/HEX. Pantone/textile references are not converted into invented HEX values.",
+    "official_reference_documented": 5
   }
 }
