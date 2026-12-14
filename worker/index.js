@@ -112,13 +112,13 @@ export class Room {
 
     if (data.type === "ready" && room.status === "waiting") {
       player.ready = !!data.ready;
-    } else if (data.type === "start" && player.host && room.status === "waiting") {
+    } else if (data.type === "start" && player.host && (room.status === "waiting" || room.status === "results")) {
       if (room.players.length < 2) {
         socket.send(JSON.stringify({ type: "error", message: "تحتاج لاعبين على الأقل لبدء الأونلاين" }));
         return;
       }
       room.status = "playing";
-      room.round = 1;
+      room.round += 1;
       room.current = {
         public: { countryId: data.flag?.id, imageUrl: data.flag?.image_url, fieldCount: data.flag?.field_colors?.length, duration: 45 },
         answer: data.flag?.field_colors || [],
